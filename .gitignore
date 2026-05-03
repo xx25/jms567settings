@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local firmware backups created by `dump` and by safety-wrapped writes
+firmware_backup_*.bin
+*.firmware.bin
